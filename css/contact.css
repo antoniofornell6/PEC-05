@@ -504,7 +504,6 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-
 .Footer {
     width: 70%;
     display: flex;
@@ -515,7 +514,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     margin: auto;
     padding: 1.25rem;
 
-    .Footer-h5 {
+    .Footer-h3 {
         font-size: clamp(0.8rem, 0.5vw, 5rem);
         hyphens: none;
     }

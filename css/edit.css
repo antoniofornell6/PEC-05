@@ -107,21 +107,27 @@ a {
     margin: auto;
     padding: 1.25rem;
 
+    .Footer-h3 {
+        font-size: clamp(0.8rem, 0.5vw, 5rem);
+        hyphens: none;
+    }
 
     .Footer-ul {
-
-
         display: flex;
         flex-flow: row nowrap;
         justify-content: space-between;
         align-items: center;
         gap: 1.25rem;
 
-
         .Socials-img {
-            width: 1.5rem;
-            height: 1.5rem;
+            min-width: 1.5rem;
+            max-width: 1.5rem;
             object-fit: contain;
         }
+
+    }
+
+    @media(max-width:1000px) {
+        width: 90%;
     }
 }

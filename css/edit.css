@@ -1,46 +1,66 @@
-* {
-    margin: 0;
-    padding: 0;
-    border: 0;
-    box-sizing: border-box;
-}
-
 :root {
-    background-color: #fff4ed;
     font-size: 100%;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
     scroll-behavior: smooth;
+    background-color: #fff4ed;
 
     --Global-Color-Black: #000000;
     --Global-Color-White: #ffffff;
     --Global-Color-General: #fff4ed;
     --Global-Color-Border: #ffdbc1;
     --Global-Color-Section: rgb(60, 87, 60);
+
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    vertical-align: baseline;
+}
+
+*::before,
+*::after {
+    display: block;
+}
+
+img,
+picture,
+video,
+iframe,
+figure,
+canvas {
+    max-width: 100%;
+    display: block;
+    width: 100%;
+    height: initial;
+    object-fit: cover;
+    object-position: center center;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
     display: block;
+    text-decoration: none;
+    color: inherit;
+    font: inherit;
 }
 
 p a {
-    color: inherit;
-    text-decoration: none;
     display: inline;
 }
 
-img {
-    width: 100%;
-    display: block;
+li,
+menu,
+summary {
+    list-style-type: none;
 }
 
-li {
-    list-style: none;
+ol {
+    counter-reset: revert;
 }
 
 h1,
@@ -50,30 +70,121 @@ h4,
 h5,
 h6,
 p,
-a {
+span,
+a,
+strong,
+blockquote,
+i,
+b,
+u,
+em,
+pre,
+code,
+mark,
+del {
     font: inherit;
+    line-height: 1em;
+    text-decoration: none;
     color: inherit;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
 }
 
-/* Tengo que desarrollarlo, pero será una estructura muy muy similar al html de Diseño Digital*/
+mark {
+    background-color: transparent;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+    content: none;
+}
+
+form,
+input,
+textarea,
+select,
+button,
+label {
+    font: inherit;
+    hyphens: auto;
+    background-color: transparent;
+    color: inherit;
+    display: block;
+    appearance: none;
+}
+
+fieldset {
+    border: none;
+}
+
+::placeholder {
+    color: unset;
+}
+
+button,
+label {
+    cursor: pointer;
+}
+
+table,
+tr,
+td,
+th,
+tbody,
+thead,
+tfoot {
+    border-collapse: collapse;
+    border-spacing: 0;
+    font: inherit;
+}
+
+svg {
+    width: 100%;
+    height: initial;
+    display: block;
+    fill: currentColor;
+}
+
+body {
+    min-height: 100vh;
+    line-height: 1.5em;
+    color: inherit;
+    hyphens: auto;
+    font-smooth: always;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    font-family: "Rubik", sans-serif;
+
+}
 
 
+
+
+/* Es posible que añada más adelante un position fixed o algo por el estilo para que,
+una vez se scrollea hacia abajo, el header se acorte y desaparezca, pero cuando hagas scroll hacia arriba, vuelva a aparercer en pequeño para desplegarse.
+Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 .Header {
     width: 100%;
     background-color: var(--Global-Color-White);
-    border: solid 2px var(--Global-Color-Border);
+    border-bottom: solid 2px var(--Global-Color-Border);
 
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    padding: 20px;
+    padding: 1.25rem;
+
+    position: relative;
+    z-index: 2;
 
     .Header-h1 {
         text-transform: uppercase;
         font-size: 100%;
-        font-weight: 100;
+        font-weight: 400;
         letter-spacing: 2px;
     }
 
@@ -83,9 +194,96 @@ a {
             flex-flow: row nowrap;
             justify-content: space-between;
             align-items: center;
-            gap: 30px;
+            gap: 1.875rem;
+
+            .Header-a {
+                font-weight: 400;
+            }
+
+            .Header-a.isActive {
+                font-weight: 500;
+            }
         }
     }
+}
+
+.Header-button {
+    display: none;
+}
+
+.Header-span {
+    padding: .2rem 1rem .2rem .2rem;
+}
+
+.Header-span--open {
+    display: block;
+}
+
+
+.Header-span--close {
+    display: none;
+
+}
+
+.Header-button.isOpen .Header-span--open {
+    display: none;
+}
+
+.Header-button.isOpen .Header-span--close {
+    display: block;
+}
+
+
+
+@media (max-width: 850px) {
+    .Header-nav {
+        display: none;
+    }
+
+    .Header-button {
+        display: block;
+    }
+}
+
+.MenuOverlay {
+    width: 100%;
+    height: 300px;
+    background-color: var(--Global-Color-Section);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+
+    transform: translateY(-100%);
+    transition: all .5s ease;
+
+    .Header-nav--overlay {
+
+
+        .Header-ul {
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: space-between;
+            align-items: center;
+            margin: 100px auto;
+            gap: 1.875rem;
+
+
+            .Header-a {
+                color: var(--Global-Color-White);
+                font-size: clamp(1.2rem, 1vw, 5rem);
+            }
+        }
+    }
+
+}
+
+
+
+.MenuOverlay.isVisible {
+    transform: translateY(0%);
 }
 
 
@@ -93,6 +291,615 @@ a {
 
 
 
+.Introduction {
+    width: 60%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    align-items: start;
+    margin: 3rem;
+    gap: 10px;
+
+    .Introduction-h2 {
+        text-transform: uppercase;
+        font-size: 1.5vh;
+        font-weight: 100;
+        hyphens: none;
+
+    }
+
+    .Introduction-h3 {
+        font-size: clamp(2rem, 7vw, 300px);
+        font-weight: 600;
+        hyphens: none
+    }
+
+    .Intro-p {
+        font-size: clamp(1rem, 2vw, 5rem);
+        hyphens: none
+    }
+}
+
+.Section-web {
+    width: 90%;
+    min-height: 90vh;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    margin: auto;
+    padding: 3.125rem;
+
+    .Section-h2 {
+        font-size: clamp(1.5rem, 2vw, 5rem);
+        font-weight: 600;
+        margin: 1.25rem;
+        padding: 1.25rem;
+        border: 2px solid var(--Global-Color-Section);
+        border-radius: 3.125rem;
+    }
+
+    .Intro-h3 {
+        text-transform: uppercase;
+        font-size: clamp(1rem, 1.5vw, 5rem);
+        font-weight: 100;
+        letter-spacing: 2px;
+    }
+
+    .Intro-h4 {
+        font-size: clamp(2rem, 4vw, 8rem);
+        font-weight: 100;
+        letter-spacing: 2px;
+        hyphens: none;
+
+    }
+
+    .Section-pictures {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.25rem;
+        margin: 1.25rem auto;
+
+        .Picture-work--intro {
+            width: 100%;
+            min-height: 60vh;
+            border-radius: .625rem;
+            overflow: hidden;
+            grid-column: span 2;
+            grid-row: span 2;
+
+            @media (max-width:1300px) {
+                grid-column: span 1;
+                grid-row: span 1;
+                min-height: 35vh;
+            }
+
+            .Section-img--intro {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--intro:hover .Section-img--intro {
+            scale: 1.5;
+        }
+
+
+        .Picture-work--detail {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--detail {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--detail:hover .Section-img--detail {
+            scale: 1.5;
+        }
+
+
+        .Picture-work--car {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--car {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--car:hover .Section-img--car {
+            scale: 1.5;
+        }
+
+        .Picture-work--tecn {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--tecn {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--tecn:hover .Section-img--tecn {
+            scale: 1.5;
+        }
+
+        .Picture-work--web {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--web {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--web:hover .Section-img--web {
+            scale: 1.5;
+        }
+
+        @media (max-width:1300px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .Lightbox-intro {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-intro.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--intro {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--intro {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Lightbox-detail {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-detail.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--detail {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--detail {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+
+
+    .Lightbox-car {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-car.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--car {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--car {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Lightbox-tecn {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-tecn.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--tecn {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--tecn {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Lightbox-web {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-web.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--web {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--web {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Text {
+
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: start;
+        align-items: start;
+
+        .Text-intro {
+            display: flex;
+            flex-flow: column nowrap;
+            gap: .625rem;
+        }
+
+        .Text-p--intro {
+            width: 90%;
+            font-size: clamp(1.5rem, 2vw, 5rem);
+            font-weight: 600;
+            hyphens: none
+        }
+
+        .Text-p {
+            width: 90%;
+            font-size: clamp(1.5rem, 2vw, 5rem);
+            font-weight: 100;
+            hyphens: none
+        }
+
+
+        .Prop {
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: end;
+            align-items: end;
+            gap: 1.25rem;
+
+            .Prop-rol {
+                width: 30vw;
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: space-between;
+                align-items: center;
+                gap: 1.25rem;
+                padding: .625rem;
+                border: 2px solid var(--Global-Color-Section);
+                border-radius: .25rem;
+
+                .Rol-h5 {
+                    font-size: clamp(1rem, 1.5vw, 5rem);
+                    font-weight: 600;
+                }
+
+                .Rol-h5--prop {
+                    text-transform: uppercase;
+                    font-size: clamp(1rem, 0.75vw, 5rem);
+                    font-weight: 100;
+                    hyphens: none;
+                }
+
+                @media (max-width:1000px) {
+                    width: 100%;
+                }
+            }
+
+            .Prop-year {
+                width: 30vw;
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+                padding: .625rem;
+                border: 2px solid var(--Global-Color-Section);
+                border-radius: .25rem;
+
+                .Year-h5 {
+                    font-size: clamp(1rem, 1.5vw, 5rem);
+                    font-weight: 600;
+
+                }
+
+                .Year-h5--prop {
+                    text-transform: uppercase;
+                    font-size: clamp(1rem, 0.75vw, 5rem);
+                    font-weight: 100;
+                }
+
+                @media (max-width:1000px) {
+                    width: 100%;
+                }
+            }
+
+            @media (max-width:1000px) {
+                margin: .625rem 0px 0px 0px;
+            }
+        }
+
+        @media (max-width:1000px) {
+            flex-flow: column nowrap;
+        }
+    }
+
+}
+
+
+.Section-web--pixar {
+
+    width: 90%;
+    min-height: 90vh;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    align-items: start;
+    gap: 10px;
+    margin: auto;
+    padding: 3.125rem;
+
+
+    .Intro-h3 {
+        text-transform: uppercase;
+        font-size: clamp(1rem, 1.5vw, 5rem);
+        font-weight: 100;
+        letter-spacing: 2px;
+    }
+
+    .Intro-h4 {
+        font-size: clamp(2rem, 4vw, 8rem);
+        font-weight: 100;
+        letter-spacing: 2px;
+        hyphens: none;
+    }
+
+    .Section-pictures {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.25rem;
+        margin: 1.25rem auto;
+
+        .Picture-work--pixar {
+            width: 100%;
+            min-height: 60vh;
+            border-radius: .625rem;
+            overflow: hidden;
+            grid-column: span 2;
+            grid-row: span 2;
+
+            @media (max-width:1300px) {
+                grid-column: span 1;
+                grid-row: span 1;
+                min-height: 35vh;
+            }
+
+            .Section-img--pixar {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--pixar:hover .Section-img--pixar {
+            scale: 1.5;
+        }
+
+
+        .Picture-work--grid {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--grid {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--grid:hover .Section-img--grid {
+            scale: 1.5;
+        }
+
+
+        .Picture-work--studio {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--studio {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--studio:hover .Section-img--studio {
+            scale: 1.5;
+        }
+
+        .Picture-work--tecno {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--tecno {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--tecno:hover .Section-img--tecno {
+            scale: 1.5;
+        }
+
+        .Picture-work--career {
+            width: 100%;
+            min-height: 35vh;
+            border-radius: .625rem;
+            overflow: hidden;
+
+
+            .Section-img--career {
+                width: 100%;
+                height: 100%;
+                transition: all .5s ease;
+            }
+        }
+
+        .Picture-work--career:hover .Section-img--career {
+            scale: 1.5;
+        }
+
+        @media (max-width:1300px) {
+            grid-template-columns: 1fr;
+        }
+    }
 
 
 
@@ -100,6 +907,327 @@ a {
 
 
 
+
+
+
+    .Lightbox-grid {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-grid.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--grid {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--grid {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Lightbox-studio {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-studio.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--studio {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--studio {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+
+
+    .Lightbox-pixar {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-pixar.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--pixar {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--pixar {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Lightbox-tecno {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-tecno.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--tecno {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--tecno {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+    .Lightbox-career {
+        width: 100%;
+        height: 100%;
+        background-color: var(--Global-Color-Section);
+        backdrop-filter: blur(2rem);
+
+        position: fixed;
+        top: 0;
+        left: 0;
+
+        display: flex;
+        flex-flow: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        opacity: 0;
+        pointer-events: none;
+        transition: all .5s ease;
+    }
+
+    .Lightbox-career.isVisible {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .Lightbox-button--career {
+        background-color: var(--Global-Color-Border);
+        padding: 1rem 2rem;
+        border-radius: .6rem;
+    }
+
+    .Lightbox-img--career {
+        width: 90%;
+        max-width: 1000px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .Text {
+
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: start;
+        align-items: start;
+
+        .Text-intro {
+            display: flex;
+            flex-flow: column nowrap;
+            gap: .625rem;
+        }
+
+        .Text-p--intro {
+            width: 90%;
+            font-size: clamp(1.5rem, 2vw, 5rem);
+            font-weight: 600;
+            hyphens: none
+        }
+
+        .Text-p {
+            width: 90%;
+            font-size: clamp(1.5rem, 2vw, 5rem);
+            font-weight: 100;
+            hyphens: none
+        }
+
+
+        .Prop {
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: end;
+            align-items: end;
+            gap: 1.25rem;
+
+            .Prop-rol {
+                width: 30vw;
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: space-between;
+                align-items: center;
+                gap: 1.25rem;
+                padding: .625rem;
+                border: 2px solid var(--Global-Color-Section);
+                border-radius: .25rem;
+
+                .Rol-h5 {
+                    font-size: clamp(1rem, 1.5vw, 5rem);
+                    font-weight: 600;
+                }
+
+                .Rol-h5--prop {
+                    text-transform: uppercase;
+                    font-size: clamp(1rem, 0.75vw, 5rem);
+                    font-weight: 100;
+                    hyphens: none;
+                }
+
+                @media (max-width:1000px) {
+                    width: 100%;
+                }
+            }
+
+            .Prop-year {
+                width: 30vw;
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: space-between;
+                align-items: center;
+                gap: 20px;
+                padding: .625rem;
+                border: 2px solid var(--Global-Color-Section);
+                border-radius: .25rem;
+
+                .Year-h5 {
+                    font-size: clamp(1rem, 1.5vw, 5rem);
+                    font-weight: 600;
+
+                }
+
+                .Year-h5--prop {
+                    text-transform: uppercase;
+                    font-size: clamp(1rem, 0.75vw, 5rem);
+                    font-weight: 100;
+                }
+
+                @media (max-width:1000px) {
+                    width: 100%;
+                }
+            }
+
+            @media (max-width:1000px) {
+                margin: .625rem 0px 0px 0px;
+            }
+        }
+
+        @media (max-width:1000px) {
+            flex-flow: column nowrap;
+        }
+    }
+}
+
+/* Después de las sections de diseño web, haría lo mismo pero
+para proyectos de UX/UI. Voy a seguir con otros htmls pero 
+completaré esta sección de UX/UI inventada más adelante*/
 
 
 

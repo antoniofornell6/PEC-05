@@ -4,6 +4,13 @@
 
     scroll-behavior: smooth;
     background-color: #fff4ed;
+    --Global-Color-Black: #000000;
+    --Global-Color-White: #ffffff;
+    --Global-Color-General: #fff4ed;
+    --Global-Color-Border: #ffdbc1;
+    --Global-Color-Section:  rgb(60, 87, 60);
+
+
 
 }
 
@@ -164,8 +171,8 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 .Header {
     width: 100%;
-    background-color: #ffffff;
-    border-bottom: solid 2px #ffdbc1;
+    background-color: var(--Global-Color-White);
+    border-bottom: solid 2px var(--Global-Color-Border);
 
     display: flex;
     flex-flow: row nowrap;
@@ -230,7 +237,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-@media (max-width: 53.125rem) {
+@media (max-width: 850px) {
     .Header-nav {
         display: none;
     }
@@ -243,7 +250,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 .MenuOverlay {
     width: 100%;
     height: 300px;
-    background-color: rgb(60, 87, 60);
+    background-color: var(--Global-Color-Section);
 
     position: fixed;
     top: 0;
@@ -267,7 +274,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
             .Header-a {
-                color: #ffffff;
+                color: var(--Global-Color-White);
                 font-size: clamp(1.2rem, 1vw, 5rem);
             }
         }
@@ -327,7 +334,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
     .Contact-conv {
         width: 100%;
-        background-color: #ffffff;
+        background-color: var(--Global-Color-White);
         display: flex;
         flex-flow: column nowrap;
         justify-content: start;
@@ -364,7 +371,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 .Name-square {
                     width: 100%;
                     min-height: 5vh;
-                    background-color: #fff4ed;
+                    background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
                 }
             }
@@ -386,7 +393,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 .Name-square {
                     width: 100%;
                     min-height: 5vh;
-                    background-color: #fff4ed;
+                    background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
                 }
             }
@@ -404,13 +411,13 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                     text-transform: uppercase;
                     font-size: .9375rem;
                     font-weight: 600;
-                                        hyphens: none;
+                    hyphens: none;
                 }
 
                 .Name-square {
                     width: 100%;
                     min-height: 5vh;
-                    background-color: #fff4ed;
+                    background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
                 }
             }
@@ -428,13 +435,13 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                     text-transform: uppercase;
                     font-size: .9375rem;
                     font-weight: 600;
-                                        hyphens: none;
+                    hyphens: none;
                 }
 
                 .Name-square {
                     width: 100%;
                     min-height: 20vh;
-                    background-color: #fff4ed;
+                    background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
                 }
             }
@@ -442,7 +449,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         }
 
         .Contact-a {
-            background-color: rgb(60, 87, 60);
+            background-color: var(--Global-Color-Section);
             color: #ffffff;
             font-size: .9375rem;
             font-weight: 100;
@@ -453,7 +460,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
     .Profile {
         width: 100%;
-        background-color: #ffffff;
+        background-color: var(--Global-Color-White);
         display: flex;
         flex-flow: column nowrap;
         justify-content: start;
@@ -480,8 +487,8 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         }
 
         .Profile-a {
-            background-color: rgb(60, 87, 60);
-            color: #ffffff;
+            background-color: var(--Global-Color-Section);
+            color: var(--Global-Color-White);
             font-size: .9375rem;
             font-weight: 100;
             border-radius: .625rem;
@@ -490,7 +497,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
     }
 
-        @media (max-width:52rem) {
+    @media (max-width:832px) {
         flex-flow: row wrap;
     }
 }

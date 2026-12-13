@@ -5,6 +5,12 @@
     scroll-behavior: smooth;
     background-color: #fff4ed;
 
+    --Global-Color-Black: #000000;
+    --Global-Color-White: #ffffff;
+    --Global-Color-General: #fff4ed;
+    --Global-Color-Border: #ffdbc1;
+    --Global-Color-Section: rgb(60, 87, 60);
+
 }
 
 *,
@@ -164,8 +170,8 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 .Header {
     width: 100%;
-    background-color: #ffffff;
-    border-bottom: solid 2px #ffdbc1;
+    background-color: var(--Global-Color-White);
+    border-bottom: solid 2px var(--Global-Color-Border);
 
     display: flex;
     flex-flow: row nowrap;
@@ -243,7 +249,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 .MenuOverlay {
     width: 100%;
     height: 300px;
-    background-color: rgb(60, 87, 60);
+    background-color: var(--Global-Color-Section);
 
     position: fixed;
     top: 0;
@@ -267,7 +273,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
             .Header-a {
-                color: #ffffff;
+                color: var(--Global-Color-White);
                 font-size: clamp(1.2rem, 1vw, 5rem);
             }
         }
@@ -361,7 +367,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         gap: 10px;
 
         .Section-li--work {
-            background-color: rgb(68, 87, 68);
+            background-color: var(--Global-Color-Section);
             width: 100%;
             border-radius: 1.25rem;
             min-height: 13.75rem;
@@ -377,9 +383,9 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 position: relative;
 
                 .Work-h4--title {
-                    color: #ffffff;
+                    color: var(--Global-Color-White);
                     font-size: 5vh;
-                    text-shadow: 0 5px 5px rgba(0, 0, 0, 0.7);
+                    text-shadow: 0 5px 5px var(--Global-Color-Section);
                 }
 
 
@@ -400,12 +406,12 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                     }
 
                     .Work-p {
-                        color: #ffffff;
+                        color: var(--Global-Color-White);
                     }
 
                     .Work-a {
-                        border: solid 2px rgb(255, 255, 255);
-                        color: #ffffff;
+                        border: solid 2px var(--Global-Color-White);
+                        color: var(--Global-Color-White);
                         padding: 10px;
                         border-radius: 5px;
                         font-size: .9375rem;
@@ -499,7 +505,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         gap: 10px;
 
         .Service-design {
-            background-color: #ffffff;
+            background-color: var(--Global-Color-White);
             border-radius: 1.25rem;
             width: 100%;
 
@@ -548,12 +554,12 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                     margin: .625rem 0px 0px .9375rem;
                 }
 
-                @media (max-width: 56.25rem) {
+                @media (max-width: 900px) {
                     grid-template-columns: repeat(2, 1fr);
                     gap: .9375rem;
                 }
 
-                @media (max-width: 50rem) {
+                @media (max-width: 800px) {
                     grid-template-columns: 1fr;
                     gap: .125rem;
                 }
@@ -561,7 +567,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         }
     }
 
-    @media (max-width:56.25rem) {
+    @media (max-width:564px) {
         .Service {
             grid-template-columns: 1fr;
         }

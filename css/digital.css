@@ -5,6 +5,12 @@
     scroll-behavior: smooth;
     background-color: #fff4ed;
 
+    --Global-Color-Black: #000000;
+    --Global-Color-White: #ffffff;
+    --Global-Color-General: #fff4ed;
+    --Global-Color-Border: #ffdbc1;
+    --Global-Color-Section: rgb(60, 87, 60);
+
 }
 
 *,
@@ -163,8 +169,8 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 .Header {
     width: 100%;
-    background-color: #ffffff;
-    border-bottom: solid 2px #ffdbc1;
+    background-color: var(--Global-Color-White);
+    border-bottom: solid 2px var(--Global-Color-Border);
 
     display: flex;
     flex-flow: row nowrap;
@@ -229,7 +235,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-@media (max-width: 53.125rem) {
+@media (max-width: 850px) {
     .Header-nav {
         display: none;
     }
@@ -242,7 +248,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 .MenuOverlay {
     width: 100%;
     height: 300px;
-    background-color: rgb(60, 87, 60);
+    background-color: var(--Global-Color-Section);
 
     position: fixed;
     top: 0;
@@ -266,7 +272,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
             .Header-a {
-                color: #ffffff;
+                color: var(--Global-Color-White);
                 font-size: clamp(1.2rem, 1vw, 5rem);
             }
         }
@@ -330,7 +336,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         font-weight: 600;
         margin: 1.25rem;
         padding: 1.25rem;
-        border: 2px solid rgb(60, 87, 60);
+        border: 2px solid var(--Global-Color-Section);
         border-radius: 3.125rem;
     }
 
@@ -463,7 +469,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-intro {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -487,7 +493,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--intro {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -501,7 +507,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-detail {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -525,7 +531,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--detail {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -541,7 +547,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-car {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -565,7 +571,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--car {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -579,7 +585,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-tecn {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -603,7 +609,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--tecn {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -617,7 +623,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-web {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -641,7 +647,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--web {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -695,7 +701,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: center;
                 gap: 1.25rem;
                 padding: .625rem;
-                border: 2px solid rgb(60, 87, 60);
+                border: 2px solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Rol-h5 {
@@ -723,7 +729,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: center;
                 gap: 20px;
                 padding: .625rem;
-                border: 2px solid rgb(60, 87, 60);
+                border: 2px solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Year-h5 {
@@ -907,7 +913,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-grid {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -931,7 +937,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--grid {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -945,7 +951,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-studio {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -969,7 +975,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--studio {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -985,7 +991,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-pixar {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -1009,7 +1015,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--pixar {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -1023,7 +1029,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-tecno {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -1047,7 +1053,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--tecno {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -1061,7 +1067,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     .Lightbox-career {
         width: 100%;
         height: 100%;
-        background-color: rgb(60, 87, 60, 0.5);
+        background-color: var(--Global-Color-Section);
         backdrop-filter: blur(2rem);
 
         position: fixed;
@@ -1085,7 +1091,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
     .Lightbox-button--career {
-        background-color: #ffdbc1;
+        background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
@@ -1160,7 +1166,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: center;
                 gap: 1.25rem;
                 padding: .625rem;
-                border: 2px solid rgb(60, 87, 60);
+                border: 2px solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Rol-h5 {
@@ -1188,7 +1194,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: center;
                 gap: 20px;
                 padding: .625rem;
-                border: 2px solid rgb(60, 87, 60);
+                border: 2px solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Year-h5 {

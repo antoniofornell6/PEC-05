@@ -1,4 +1,4 @@
-'use estrict'
+'use strict'
 
 
 const headerButton = document.querySelector(`.Header-button`)

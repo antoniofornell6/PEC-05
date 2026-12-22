@@ -427,22 +427,22 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
     .work-web {
-        background-image: url(../assets/web-renault.png);
+        background-image: url(../assets/web-renault-car.png);
 
 
     }
 
     .work-ux {
-        background-image: url(../assets/web-pixar.png);
+        background-image: url(../assets/web-pixar-toy.png);
         backdrop-filter: blur(20);
     }
 
     .work-social {
-        background-image: url(../assets/flyer-invitaciones.png);
+        background-image: url(../assets/flyer-invitaciones-edit.png);
     }
 
     .work-edit {
-        background-image: url(../assets/bahroom-cosentino.jpg);
+        background-image: url(../assets/bahroom-cosentino-edit.png);
     }
 
 

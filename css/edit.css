@@ -362,7 +362,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         gap: 1.25rem;
         margin: 1.25rem auto;
 
-        .Picture-work--intro {
+        .Picture-cosentino--intro {
             width: 100%;
             min-height: 60vh;
             border-radius: .625rem;
@@ -383,81 +383,81 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
             }
         }
 
-        .Picture-work--intro:hover .Section-img--intro {
+        .Picture-cosentino--intro:hover .Section-img--intro {
             scale: 1.5;
         }
 
 
-        .Picture-work--detail {
+        .Picture-work--pag {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--detail {
+            .Section-img--pag {
                 width: 100%;
                 height: 100%;
                 transition: scale .5s ease;
             }
         }
 
-        .Picture-work--detail:hover .Section-img--detail {
+        .Picture-work--pag:hover .Section-img--pag {
             scale: 1.5;
         }
 
 
-        .Picture-work--car {
+        .Picture-work--scalea {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--car {
+            .Section-img--scalea {
                 width: 100%;
                 height: 100%;
                 transition: all .5s ease;
             }
         }
 
-        .Picture-work--car:hover .Section-img--car {
+        .Picture-work--scalea:hover .Section-img--scalea {
             scale: 1.5;
         }
 
-        .Picture-work--tecn {
+        .Picture-work--silestone {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--tecn {
+            .Section-img--silestone {
                 width: 100%;
                 height: 100%;
                 transition: scale .5s ease;
             }
         }
 
-        .Picture-work--tecn:hover .Section-img--tecn {
+        .Picture-work--silestone:hover .Section-img--silestone {
             scale: 1.5;
         }
 
-        .Picture-work--web {
+        .Picture-work--ukiyo {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--web {
+            .Section-img--ukiyo {
                 width: 100%;
                 height: 100%;
                 transition: scale .5s ease;
             }
         }
 
-        .Picture-work--web:hover .Section-img--web {
+        .Picture-work--ukiyo:hover .Section-img--ukiyo {
             scale: 1.5;
         }
 
@@ -504,7 +504,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
 
-    .Lightbox-detail {
+    .Lightbox-pag {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -525,18 +525,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: opacity .5s ease;
     }
 
-    .Lightbox-detail.isVisible {
+    .Lightbox-pag.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--detail {
+    .Lightbox-button--pag {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--detail {
+    .Lightbox-img--pag {
         width: 90%;
         max-width: 1000px;
     }
@@ -544,7 +544,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-    .Lightbox-car {
+    .Lightbox-scalea {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -565,24 +565,24 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: opacity .5s ease;
     }
 
-    .Lightbox-car.isVisible {
+    .Lightbox-scalea.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--car {
+    .Lightbox-button--scalea {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--car {
+    .Lightbox-img--scalea {
         width: 90%;
         max-width: 1000px;
     }
 
 
-    .Lightbox-tecn {
+    .Lightbox-silestone {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -603,24 +603,24 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: opacity .5s ease;
     }
 
-    .Lightbox-tecn.isVisible {
+    .Lightbox-silestone.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--tecn {
+    .Lightbox-button--silestone {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--tecn {
+    .Lightbox-img--silestone {
         width: 90%;
         max-width: 1000px;
     }
 
 
-    .Lightbox-web {
+    .Lightbox-ukiyo {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -641,18 +641,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: opacity .5s ease;
     }
 
-    .Lightbox-web.isVisible {
+    .Lightbox-ukiyo.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--web {
+    .Lightbox-button--ukiyo {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--web {
+    .Lightbox-img--ukiyo {
         width: 90%;
         max-width: 1000px;
     }
@@ -762,7 +762,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 }
 
 
-.Section-web--pixar {
+.Section-web--avila {
 
     width: 90%;
     min-height: 90vh;
@@ -797,7 +797,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         gap: 1.25rem;
         margin: 1.25rem auto;
 
-        .Picture-work--pixar {
+        .Picture-work--avila {
             width: 100%;
             min-height: 60vh;
             border-radius: .625rem;
@@ -811,88 +811,88 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 min-height: 35vh;
             }
 
-            .Section-img--pixar {
+            .Section-img--avila {
                 width: 100%;
                 height: 100%;
                 transition: all .5s ease;
             }
         }
 
-        .Picture-work--pixar:hover .Section-img--pixar {
+        .Picture-work--avila:hover .Section-img--avila {
             scale: 1.5;
         }
 
 
-        .Picture-work--grid {
+        .Picture-work--entrevista {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--grid {
+            .Section-img--entrevista {
                 width: 100%;
                 height: 100%;
                 transition: all .5s ease;
             }
         }
 
-        .Picture-work--grid:hover .Section-img--grid {
+        .Picture-work--entrevista:hover .Section-img--entrevista {
             scale: 1.5;
         }
 
 
-        .Picture-work--studio {
+        .Picture-work--carmen {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--studio {
+            .Section-img--carmen {
                 width: 100%;
                 height: 100%;
                 transition: all .5s ease;
             }
         }
 
-        .Picture-work--studio:hover .Section-img--studio {
+        .Picture-work--carmen:hover .Section-img--carmen {
             scale: 1.5;
         }
 
-        .Picture-work--tecno {
+        .Picture-work--blanca {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--tecno {
+            .Section-img--blanca {
                 width: 100%;
                 height: 100%;
                 transition: all .5s ease;
             }
         }
 
-        .Picture-work--tecno:hover .Section-img--tecno {
+        .Picture-work--blanca:hover .Section-img--blanca {
             scale: 1.5;
         }
 
-        .Picture-work--career {
+        .Picture-work--elena {
             width: 100%;
             min-height: 35vh;
             border-radius: .625rem;
             overflow: hidden;
 
 
-            .Section-img--career {
+            .Section-img--elena {
                 width: 100%;
                 height: 100%;
                 transition: all .5s ease;
             }
         }
 
-        .Picture-work--career:hover .Section-img--career {
+        .Picture-work--elena:hover .Section-img--elena {
             scale: 1.5;
         }
 
@@ -910,7 +910,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-    .Lightbox-grid {
+    .Lightbox-entrevista {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -931,24 +931,24 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: all .5s ease;
     }
 
-    .Lightbox-grid.isVisible {
+    .Lightbox-entrevista.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--grid {
+    .Lightbox-button--entrevista {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--grid {
+    .Lightbox-img--entrevista {
         width: 90%;
         max-width: 1000px;
     }
 
 
-    .Lightbox-studio {
+    .Lightbox-carmen {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -969,18 +969,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: all .5s ease;
     }
 
-    .Lightbox-studio.isVisible {
+    .Lightbox-carmen.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--studio {
+    .Lightbox-button--carmen {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--studio {
+    .Lightbox-img--carmen {
         width: 90%;
         max-width: 1000px;
     }
@@ -988,7 +988,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-    .Lightbox-pixar {
+    .Lightbox-avila {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -1009,24 +1009,24 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: all .5s ease;
     }
 
-    .Lightbox-pixar.isVisible {
+    .Lightbox-avila.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--pixar {
+    .Lightbox-button--avila {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--pixar {
+    .Lightbox-img--avila {
         width: 90%;
         max-width: 1000px;
     }
 
 
-    .Lightbox-tecno {
+    .Lightbox-blanca {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -1047,24 +1047,24 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: all .5s ease;
     }
 
-    .Lightbox-tecno.isVisible {
+    .Lightbox-blanca.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--tecno {
+    .Lightbox-button--blanca {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--tecno {
+    .Lightbox-img--blanca {
         width: 90%;
         max-width: 1000px;
     }
 
 
-    .Lightbox-career {
+    .Lightbox-elena {
         width: 100%;
         height: 100%;
         background-color: var(--Global-Color-Section);
@@ -1085,18 +1085,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         transition: all .5s ease;
     }
 
-    .Lightbox-career.isVisible {
+    .Lightbox-elena.isVisible {
         opacity: 1;
         pointer-events: auto;
     }
 
-    .Lightbox-button--career {
+    .Lightbox-button--elena {
         background-color: var(--Global-Color-Border);
         padding: 1rem 2rem;
         border-radius: .6rem;
     }
 
-    .Lightbox-img--career {
+    .Lightbox-img--elena {
         width: 90%;
         max-width: 1000px;
     }

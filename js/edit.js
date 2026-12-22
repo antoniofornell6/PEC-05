@@ -48,186 +48,186 @@ buttonIntro.addEventListener(`click`, (e) => {
 })
 
 
-const sectionDetail = document.querySelector(`.Section-img--detail`)
-const lightboxDetail = document.querySelector(`.Lightbox-detail`)
-const lightboxDt = document.querySelector(`.Lightbox-img--detail`)
-const buttonDetail = document.querySelector(`.Lightbox-button--detail`)
+const sectionPag = document.querySelector(`.Section-img--pag`)
+const lightboxPag = document.querySelector(`.Lightbox-pag`)
+const lightboxPg = document.querySelector(`.Lightbox-img--pag`)
+const buttonPag = document.querySelector(`.Lightbox-button--pag`)
 
-console.log(sectionDetail)
-console.log(lightboxDetail)
+console.log(sectionPag)
+console.log(lightboxPag)
 
 
-sectionDetail.addEventListener(`click`, (e) => {
-    lightboxDetail.classList.add(`isVisible`)
+sectionPag.addEventListener(`click`, (e) => {
+    lightboxPag.classList.add(`isVisible`)
 })
 
 
-buttonDetail.addEventListener(`click`, (e) => {
-    lightboxDetail.classList.remove(`isVisible`)
+buttonPag.addEventListener(`click`, (e) => {
+    lightboxPag.classList.remove(`isVisible`)
 })
 
 
-const sectionCar = document.querySelector(`.Section-img--car`)
-const lightboxCar = document.querySelector(`.Lightbox-car`)
-const lightboxCr = document.querySelector(`.Lightbox-img--car`)
-const buttonCar = document.querySelector(`.Lightbox-button--car`)
+const sectionScalea = document.querySelector(`.Section-img--scalea`)
+const lightboxScalea = document.querySelector(`.Lightbox-scalea`)
+const lightboxSc = document.querySelector(`.Lightbox-img--scalea`)
+const buttonScalea = document.querySelector(`.Lightbox-button--scalea`)
 
-console.log(sectionCar)
-console.log(lightboxCar)
+console.log(sectionScalea)
+console.log(lightboxScalea)
 
 
-sectionCar.addEventListener(`click`, (e) => {
-    lightboxCar.classList.add(`isVisible`)
+sectionScalea.addEventListener(`click`, (e) => {
+    lightboxScalea.classList.add(`isVisible`)
 })
 
 
-buttonCar.addEventListener(`click`, (e) => {
-    lightboxCar.classList.remove(`isVisible`)
-})
-
-
-
-const sectionTecn = document.querySelector(`.Section-img--tecn`)
-const lightboxTecn = document.querySelector(`.Lightbox-tecn`)
-const lightboxTc = document.querySelector(`.Lightbox-img--tecn`)
-const buttonTecn = document.querySelector(`.Lightbox-button--tecn`)
-
-console.log(sectionTecn)
-console.log(lightboxTecn)
-
-
-sectionTecn.addEventListener(`click`, (e) => {
-    lightboxTecn.classList.add(`isVisible`)
-})
-
-
-buttonTecn.addEventListener(`click`, (e) => {
-    lightboxTecn.classList.remove(`isVisible`)
-})
-
-
-const sectionWeb = document.querySelector(`.Section-img--web`)
-const lightboxWeb = document.querySelector(`.Lightbox-web`)
-const lightboxWb = document.querySelector(`.Lightbox-img--web`)
-const buttonWeb = document.querySelector(`.Lightbox-button--web`)
-
-console.log(sectionWeb)
-console.log(lightboxWeb)
-
-
-sectionWeb.addEventListener(`click`, (e) => {
-    lightboxWeb.classList.add(`isVisible`)
-})
-
-
-buttonWeb.addEventListener(`click`, (e) => {
-    lightboxWeb.classList.remove(`isVisible`)
+buttonScalea.addEventListener(`click`, (e) => {
+    lightboxScalea.classList.remove(`isVisible`)
 })
 
 
 
+const sectionSil = document.querySelector(`.Section-img--silestone`)
+const lightboxSil = document.querySelector(`.Lightbox-silestone`)
+const lightboxSl = document.querySelector(`.Lightbox-img--silestone`)
+const buttonSil = document.querySelector(`.Lightbox-button--silestone`)
+
+console.log(sectionSil)
+console.log(lightboxSil)
 
 
-
-
-
-
-
-
-
-
-
-const sectionGrid = document.querySelector(`.Section-img--grid`)
-const lightboxGrid = document.querySelector(`.Lightbox-grid`)
-const lightboxGr = document.querySelector(`.Lightbox-img--grid`)
-const buttonGrid = document.querySelector(`.Lightbox-button--grid`)
-
-console.log(sectionGrid)
-console.log(lightboxGrid)
-
-
-sectionGrid.addEventListener(`click`, (e) => {
-    lightboxGrid.classList.add(`isVisible`)
+sectionSil.addEventListener(`click`, (e) => {
+    lightboxSil.classList.add(`isVisible`)
 })
 
 
-buttonGrid.addEventListener(`click`, (e) => {
-    lightboxGrid.classList.remove(`isVisible`)
+buttonSil.addEventListener(`click`, (e) => {
+    lightboxSil.classList.remove(`isVisible`)
+})
+
+
+const sectionUkiyo = document.querySelector(`.Section-img--ukiyo`)
+const lightboxUkiyo = document.querySelector(`.Lightbox-ukiyo`)
+const lightboxUk = document.querySelector(`.Lightbox-img--ukiyo`)
+const buttonUkiyo = document.querySelector(`.Lightbox-button--ukiyo`)
+
+console.log(sectionUkiyo)
+console.log(lightboxUkiyo)
+
+
+sectionUkiyo.addEventListener(`click`, (e) => {
+    lightboxUkiyo.classList.add(`isVisible`)
+})
+
+
+buttonUkiyo.addEventListener(`click`, (e) => {
+    lightboxUkiyo.classList.remove(`isVisible`)
 })
 
 
 
-const sectionStudio = document.querySelector(`.Section-img--studio`)
-const lightboxStudio = document.querySelector(`.Lightbox-studio`)
-const lightboxSt = document.querySelector(`.Lightbox-img--studio`)
-const buttonStudio = document.querySelector(`.Lightbox-button--studio`)
-
-console.log(sectionStudio)
-console.log(lightboxStudio)
 
 
-sectionStudio.addEventListener(`click`, (e) => {
-    lightboxStudio.classList.add(`isVisible`)
+
+
+
+
+
+
+
+
+//animación para abrir las imágenes y verlas en grande
+const sectionEntrevista = document.querySelector(`.Section-img--entrevista`)
+const lightboxEntrevista = document.querySelector(`.Lightbox-entrevista`)
+const lightboxEnt = document.querySelector(`.Lightbox-img--entrevista`)
+const buttonEntrevista = document.querySelector(`.Lightbox-button--entrevista`)
+
+console.log(sectionEntrevista)
+console.log(lightboxEntrevista)
+
+
+sectionEntrevista.addEventListener(`click`, (e) => {
+    lightboxEntrevista.classList.add(`isVisible`)
 })
 
 
-buttonStudio.addEventListener(`click`, (e) => {
-    lightboxStudio.classList.remove(`isVisible`)
+buttonEntrevista.addEventListener(`click`, (e) => {
+    lightboxEntrevista.classList.remove(`isVisible`)
 })
 
 
-const sectionPixar = document.querySelector(`.Section-img--pixar`)
-const lightboxPixar = document.querySelector(`.Lightbox-pixar`)
-const lightboxPx = document.querySelector(`.Lightbox-img--pixar`)
-const buttonPixar = document.querySelector(`.Lightbox-button--pixar`)
 
-console.log(sectionPixar)
-console.log(lightboxPixar)
+const sectionCarmen = document.querySelector(`.Section-img--carmen`)
+const lightboxCarmen = document.querySelector(`.Lightbox-carmen`)
+const lightboxCr = document.querySelector(`.Lightbox-img--carmen`)
+const buttonCarmen = document.querySelector(`.Lightbox-button--carmen`)
+
+console.log(sectionCarmen)
+console.log(lightboxCarmen)
 
 
-sectionPixar.addEventListener(`click`, (e) => {
-    lightboxPixar.classList.add(`isVisible`)
+sectionCarmen.addEventListener(`click`, (e) => {
+    lightboxCarmen.classList.add(`isVisible`)
 })
 
 
-buttonPixar.addEventListener(`click`, (e) => {
-    lightboxPixar.classList.remove(`isVisible`)
+buttonCarmen.addEventListener(`click`, (e) => {
+    lightboxCarmen.classList.remove(`isVisible`)
 })
 
 
-const sectionTecno = document.querySelector(`.Section-img--tecno`)
-const lightboxTecno = document.querySelector(`.Lightbox-tecno`)
-const lightboxTcn = document.querySelector(`.Lightbox-img--tecno`)
-const buttonTecno = document.querySelector(`.Lightbox-button--tecno`)
+const sectionAvila = document.querySelector(`.Section-img--avila`)
+const lightboxAvila = document.querySelector(`.Lightbox-avila`)
+const lightboxAv = document.querySelector(`.Lightbox-img--avila`)
+const buttonAvila = document.querySelector(`.Lightbox-button--avila`)
 
-console.log(sectionTecno)
-console.log(lightboxTecno)
+console.log(sectionAvila)
+console.log(lightboxAvila)
 
 
-sectionTecno.addEventListener(`click`, (e) => {
-    lightboxTecno.classList.add(`isVisible`)
+sectionAvila.addEventListener(`click`, (e) => {
+    lightboxAvila.classList.add(`isVisible`)
 })
 
 
-buttonTecno.addEventListener(`click`, (e) => {
-    lightboxTecno.classList.remove(`isVisible`)
+buttonAvila.addEventListener(`click`, (e) => {
+    lightboxAvila.classList.remove(`isVisible`)
 })
 
 
-const sectionCareer = document.querySelector(`.Section-img--career`)
-const lightboxCareer = document.querySelector(`.Lightbox-career`)
-const lightboxCre = document.querySelector(`.Lightbox-img--career`)
-const buttonCareer = document.querySelector(`.Lightbox-button--career`)
+const sectionBlanca = document.querySelector(`.Section-img--blanca`)
+const lightboxBlanca = document.querySelector(`.Lightbox-blanca`)
+const lightboxBln = document.querySelector(`.Lightbox-img--blanca`)
+const buttonBlanca = document.querySelector(`.Lightbox-button--blanca`)
 
-console.log(sectionCareer)
-console.log(lightboxCareer)
+console.log(sectionBlanca)
+console.log(lightboxBlanca)
 
 
-sectionCareer.addEventListener(`click`, (e) => {
-    lightboxCareer.classList.add(`isVisible`)
+sectionBlanca.addEventListener(`click`, (e) => {
+    lightboxBlanca.classList.add(`isVisible`)
 })
 
 
-buttonCareer.addEventListener(`click`, (e) => {
-    lightboxCareer.classList.remove(`isVisible`)
+buttonBlanca.addEventListener(`click`, (e) => {
+    lightboxBlanca.classList.remove(`isVisible`)
+})
+
+
+const sectionElena = document.querySelector(`.Section-img--elena`)
+const lightboxElena = document.querySelector(`.Lightbox-elena`)
+const lightboxEle = document.querySelector(`.Lightbox-img--elena`)
+const buttonElena = document.querySelector(`.Lightbox-button--elena`)
+
+console.log(sectionElena)
+console.log(lightboxElena)
+
+
+sectionElena.addEventListener(`click`, (e) => {
+    lightboxElena.classList.add(`isVisible`)
+})
+
+
+buttonElena.addEventListener(`click`, (e) => {
+    lightboxElena.classList.remove(`isVisible`)
 })

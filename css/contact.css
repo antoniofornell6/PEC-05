@@ -8,7 +8,7 @@
     --Global-Color-White: #ffffff;
     --Global-Color-General: #fff4ed;
     --Global-Color-Border: #ffdbc1;
-    --Global-Color-Section:  rgb(60, 87, 60);
+    --Global-Color-Section: rgb(60, 87, 60);
 
 
 
@@ -362,17 +362,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: start;
                 gap: .3125rem;
 
-                .Name-h3 {
+                .Form-label {
                     text-transform: uppercase;
                     font-size: 15px;
                     font-weight: 600;
                 }
 
-                .Name-square {
+                .Form-input {
                     width: 100%;
                     min-height: 5vh;
                     background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
+                    padding: .625rem;
                 }
             }
 
@@ -383,18 +384,19 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: start;
                 gap: .3125rem;
 
-                .Name-h3 {
+                .Form-label {
                     text-transform: uppercase;
                     font-size: .9375rem;
                     font-weight: 600;
                     hyphens: none;
                 }
 
-                .Name-square {
+                .Form-input {
                     width: 100%;
                     min-height: 5vh;
                     background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
+                    padding: .625rem;
                 }
             }
 
@@ -407,18 +409,19 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 grid-row: span 2;
                 grid-column: span 2;
 
-                .Name-h3 {
+                .Form-label {
                     text-transform: uppercase;
                     font-size: .9375rem;
                     font-weight: 600;
                     hyphens: none;
                 }
 
-                .Name-square {
+                .Form-input {
                     width: 100%;
                     min-height: 5vh;
                     background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
+                    padding: .625rem;
                 }
             }
 
@@ -431,24 +434,25 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 grid-row: span 2;
                 grid-column: span 2;
 
-                .Name-h3 {
+                .Form-label {
                     text-transform: uppercase;
                     font-size: .9375rem;
                     font-weight: 600;
                     hyphens: none;
                 }
 
-                .Name-square {
+                .Form-textarea {
                     width: 100%;
                     min-height: 20vh;
                     background-color: var(--Global-Color-General);
                     border-radius: .3125rem;
+                    padding: .625rem;
                 }
             }
 
         }
 
-        .Contact-a {
+        .Form-button {
             background-color: var(--Global-Color-Section);
             color: #ffffff;
             font-size: .9375rem;

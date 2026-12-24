@@ -69,7 +69,7 @@
     </div>
 
 
-
+    <!-- Introducción a las secciones de contacto -->
     <main>
         <div class="Introduction">
             <h2 class="Introduction-h2">Contacto & Contratación</h2>
@@ -80,28 +80,33 @@
             </p>
         </div>
 
-        <Section class="Contact-section">
+
+
+
+
+        <!-- Formulario ayudado por Edu. La idea es que sea un formulario pensado para que puedan ponerse en contacto conmigo. -->
+        <section class="Contact-section">
             <div class="Contact-conv">
                 <h2 class="Contact-h2">Iniciar conversación</h2>
-                <div class="Form">
+                <form class="Form" action="#" method="post">
                     <div class="Name">
-                        <h2 class="Name-h3">Nombre y apellidos / Organización</h2>
-                        <div class="Name-square"></div>
+                        <label for="nombre" class="Form-label">Nombre y apellidos / Organización</label>
+                        <input type="text" id="nombre" name="nombre" class="Form-input" autocomplete="name" required>
                     </div>
                     <div class="Email-corp">
-                        <h2 class="Name-h3">Correo electrónico corporativo</h2>
-                        <div class="Name-square"></div>
+                        <label for="email" class="Form-label">Correo electrónico corporativo</label>
+                        <input type="email" id="email" name="email" class="Form-input" autocomplete="email" required>
                     </div>
                     <div class="Mod-corp">
-                        <h2 class="Name-h3">Modalidad o rol propuesto</h2>
-                        <div class="Name-square"></div>
+                        <label for="rol" class="Form-label">Modalidad o rol propuesto</label>
+                        <input type="text" id="rol" name="rol" class="Form-input">
                     </div>
                     <div class="Team-corp">
-                        <h2 class="Name-h3">Cuéntame sobre el equipo o proyecto</h2>
-                        <div class="Name-square"></div>
+                        <label for="mensaje" class="Form-label">Cuéntame sobre el equipo o proyecto</label>
+                        <textarea id="mensaje" name="mensaje" class="Form-textarea" rows="5"></textarea>
                     </div>
-                </div>
-                <a href="" class="Contact-a">Enviar mensaje</a>
+                </form>
+                <button type="submit" class="Form-button">Enviar mensaje</button>
             </div>
 
             <div class="Profile">
@@ -116,13 +121,7 @@
                 <a href="assets/cv-portfolio.pdf" target="_blank" class="Profile-a">Descargar CV (PDF)</a>
 
             </div>
-        </Section>
-
-
-
-
-
-
+        </section>
 
 
     </main>
@@ -145,12 +144,14 @@
                     </a>
                 </li>
                 <li class="Footer-li">
-                    <a href="https://www.linkedin.com/in/antoniofornell/" target="_blank" rel="noopener noreferrer" class="Footer-a">
+                    <a href="https://www.linkedin.com/in/antoniofornell/" target="_blank" rel="noopener noreferrer"
+                        class="Footer-a">
                         <img src="assets/linkedin.svg" loading="lazy" alt="Linkedin" class="Socials-img">
                     </a>
                 </li>
                 <li class="Footer-li">
-                    <a href="https://github.com/antoniofornell6" target="_blank" rel="noopener noreferrer" class="Footer-a">
+                    <a href="https://github.com/antoniofornell6" target="_blank" rel="noopener noreferrer"
+                        class="Footer-a">
                         <img src="assets/github.svg" loading="lazy" alt="Github" class="Socials-img">
                     </a>
                 </li>

@@ -466,196 +466,6 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         }
     }
 
-    .Lightbox-intro {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .5s ease;
-    }
-
-    .Lightbox-intro.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--intro {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--intro {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-    .Lightbox-pag {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .5s ease;
-    }
-
-    .Lightbox-pag.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--pag {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--pag {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-
-
-    .Lightbox-scalea {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .5s ease;
-    }
-
-    .Lightbox-scalea.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--scalea {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--scalea {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-    .Lightbox-silestone {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .5s ease;
-    }
-
-    .Lightbox-silestone.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--silestone {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--silestone {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-    .Lightbox-ukiyo {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity .5s ease;
-    }
-
-    .Lightbox-ukiyo.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--ukiyo {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--ukiyo {
-        width: 90%;
-        max-width: 1000px;
-    }
 
 
     .Text {
@@ -903,226 +713,6 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-
-
-
-
-
-
-
-    .Lightbox-entrevista {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: all .5s ease;
-    }
-
-    .Lightbox-entrevista.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--entrevista {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--entrevista {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-    .Lightbox-carmen {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: all .5s ease;
-    }
-
-    .Lightbox-carmen.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--carmen {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--carmen {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-
-
-    .Lightbox-avila {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: all .5s ease;
-    }
-
-    .Lightbox-avila.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--avila {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--avila {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-    .Lightbox-blanca {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: all .5s ease;
-    }
-
-    .Lightbox-blanca.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--blanca {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--blanca {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-    .Lightbox-elena {
-        width: 100%;
-        height: 100%;
-        background-color: var(--Global-Color-Section);
-        backdrop-filter: blur(2rem);
-
-        position: fixed;
-        top: 0;
-        left: 0;
-
-        display: flex;
-        flex-flow: column;
-        justify-content: center;
-        align-items: center;
-        gap: 2rem;
-
-        opacity: 0;
-        pointer-events: none;
-        transition: all .5s ease;
-    }
-
-    .Lightbox-elena.isVisible {
-        opacity: 1;
-        pointer-events: auto;
-    }
-
-    .Lightbox-button--elena {
-        background-color: var(--Global-Color-Border);
-        padding: 1rem 2rem;
-        border-radius: .6rem;
-    }
-
-    .Lightbox-img--elena {
-        width: 90%;
-        max-width: 1000px;
-    }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     .Text {
 
         display: flex;
@@ -1225,9 +815,43 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
-/* Después de las sections de diseño web, haría lo mismo pero
-para proyectos de UX/UI. Voy a seguir con otros htmls pero 
-completaré esta sección de UX/UI inventada más adelante*/
+
+.Lightbox {
+    width: 100%;
+    height: 100%;
+    background-color: var(--Global-Color-Section);
+    backdrop-filter: blur(2rem);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .5s ease;
+}
+
+.Lightbox.isVisible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.Lightbox-button {
+    background-color: var(--Global-Color-Border);
+    padding: 1rem 2rem;
+    border-radius: .6rem;
+}
+
+.Lightbox-img {
+    width: 90%;
+    max-width: 62.5rem;
+}
 
 
 

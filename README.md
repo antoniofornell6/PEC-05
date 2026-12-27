@@ -17,7 +17,7 @@ El portafolio incluye las siguientes secciones:
 ## Estructura del proyecto
 
 ```text
-PEC-04/
+PORTFOLIO WEB
 ├── index.html              # Página de inicio
 ├── digital.html            # Proyectos de diseño digital
 ├── edit.html               # Proyectos de diseño editorial

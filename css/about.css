@@ -1,3 +1,4 @@
+/* Reset general */
 :root {
     font-size: 100%;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -163,10 +164,7 @@ body {
 
 
 
-/* Es posible que añada más adelante un position fixed o algo por el estilo para que,
-una vez se scrollea hacia abajo, el header se acorte y desaparezca, pero cuando hagas scroll hacia arriba, vuelva a aparercer en pequeño para desplegarse.
-Solo se vería desplegado si estás en el inicio inicio de esta web*/
-
+/* Menú encabezado principal de la web */
 .Header {
     width: 100%;
     background-color: var(--Global-Color-White);
@@ -181,6 +179,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     position: relative;
     z-index: 2;
 
+    /* Identidad / nombre del portfolio */
     .Header-h1 {
         text-transform: uppercase;
         font-size: 100%;
@@ -188,6 +187,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         letter-spacing: .125rem;
     }
 
+    /* Menú con enlaces de navegación */
     .Header-nav {
         .Header-ul {
             display: flex;
@@ -207,6 +207,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+/* Botón del menú móvil */
 .Header-button {
     display: none;
 }
@@ -234,7 +235,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 }
 
 
-
+/* Responsive que oculta el menú horizontal y muestra el botón móvil */
 @media (max-width: 53.125rem) {
     .Header-nav {
         display: none;
@@ -245,6 +246,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+/* Menú desplegable */
 .MenuOverlay {
     width: 100%;
     height: 18.75rem;
@@ -287,14 +289,14 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 }
 
 
-
+/* Encabezado del main */
 .Introduction {
     width: 80%;
     display: flex;
     flex-flow: column nowrap;
     justify-content: start;
     align-items: start;
-    margin: 48px;
+    margin: 3rem;
     gap: .625rem;
 
     .Introduction-h2 {
@@ -304,8 +306,9 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         hyphens: none;
     }
 
+    /* Titulo principal */
     .Introduction-h3 {
-        font-size: clamp(32px, 7vw, 18.75rem);
+        font-size: clamp(2rem, 7vw, 18.75rem);
         font-weight: 600;
         hyphens: none
     }
@@ -321,15 +324,15 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
-
+/* Perfil y ficha técnica */
 .Profile-section {
     width: 100%;
     display: flex;
     flex-flow: row nowrap;
     justify-content: center;
     align-items: start;
-    gap: 20px;
-    padding: 50px;
+    gap: 1.25rem;
+    padding: 3.125rem;
 
     .Profile {
         width: 100%;
@@ -337,13 +340,13 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         flex-flow: column nowrap;
         justify-content: start;
         align-items: start;
-        gap: 20px;
+        gap: 1.25rem;
 
         .Profile-img {
             width: 100%;
             min-height: 60vh;
             object-fit: cover;
-            border-radius: 10px;
+            border-radius: .625rem;
 
         }
 
@@ -352,7 +355,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
             flex-flow: column nowrap;
             justify-content: start;
             align-items: start;
-            gap: 10px;
+            gap: .625rem;
 
             .Profile-h3 {
                 font-size: 3vh;
@@ -374,15 +377,15 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 
 
-
+    /* Columna derecha: ficha profesional */
     .File {
         width: 100%;
         display: flex;
         flex-flow: column nowrap;
         justify-content: start;
         align-items: start;
-        gap: 20px;
-        padding: 5px;
+        gap: 1.25rem;
+        padding: .3125rem;
 
         .File-h4 {
             text-transform: uppercase;
@@ -390,48 +393,49 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
             font-weight: 100;
         }
 
+        /* Grid de tarjetas de datos */
         .Rol-pro {
             width: 100%;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
+            gap: 1.25rem;
 
             .Main-rol--designer {
                 background-color: var(--Global-Color-White);
-                border-radius: 5px;
+                border-radius: .3125rem;
                 display: flex;
                 flex-flow: column nowrap;
-                gap: 5px;
-                padding: 20px;
+                gap: .3125rem;
+                padding: 1.25rem;
 
                 .Rol-h5 {
                     text-transform: uppercase;
-                    font-size: clamp(16px, 1.3vw, 32px);
+                    font-size: clamp(1rem, 1.3vw, 2rem);
                     font-weight: 100;
                 }
 
                 .Rol-h6 {
-                    font-size: clamp(16px, 1vw, 48px);
+                    font-size: clamp(1rem, 1vw, 3rem);
                     font-weight: 600;
                 }
             }
 
             .Main-rol--land {
                 background-color: var(--Global-Color-White);
-                border-radius: 5px;
+                border-radius: .3125rem;
                 display: flex;
                 flex-flow: column nowrap;
-                gap: 5px;
-                padding: 20px;
+                gap: .3125rem;
+                padding: 1.25rem;
 
                 .Rol-h5 {
                     text-transform: uppercase;
-                    font-size: clamp(16px, 1.3vw, 32px);
+                    font-size: clamp(1rem, 1.3vw, 2rem);
                     font-weight: 100;
                 }
 
                 .Rol-h6 {
-                    font-size: clamp(16px, 1vw, 48px);
+                    font-size: clamp(1rem, 1vw, 3rem);
                     font-weight: 600;
                 }
             }
@@ -448,12 +452,12 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
                 .Rol-h5 {
                     text-transform: uppercase;
-                    font-size: clamp(16px, 1.3vw, 32px);
+                    font-size: clamp(1rem, 1.3vw, 2rem);
                     font-weight: 100;
                 }
 
                 .Rol-h6 {
-                    font-size: clamp(16px, 1vw, 48px);
+                    font-size: clamp(1rem, 1vw, 3rem);
                     font-weight: 600;
                 }
 
@@ -476,7 +480,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
             flex-flow: row nowrap;
             justify-content: start;
             align-items: center;
-            gap: 20px;
+            gap: 1.25rem;
 
             .Work-product {
                 width: 100%;
@@ -485,13 +489,13 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 flex-flow: column nowrap;
                 justify-content: center;
                 align-items: center;
-                gap: 10px;
-                padding: 20px;
-                border-radius: 5px;
+                gap: .625rem;
+                padding: 1.25rem;
+                border-radius: .3125rem;
 
                 .Product-h5 {
                     text-transform: uppercase;
-                    font-size: clamp(16px, 1.3vw, 32px);
+                    font-size: clamp(1rem, 1.3vw, 2rem);
                     font-weight: 100;
                 }
 
@@ -511,36 +515,41 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+
+/* Pie de la web */
 .Footer {
     width: 70%;
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 1.25rem;
     margin: auto;
-    padding: 20px;
+    padding: 1.25rem;
 
+    /* Nombre del perfil */
     .Footer-h3 {
-        font-size: clamp(12.8px, 0.5vw, 80px);
+        font-size: clamp(12.8px, 0.5vw, 5rem);
         hyphens: none;
     }
 
+    /* Lista de iconos de redes sociales */
     .Footer-ul {
         display: flex;
         flex-flow: row nowrap;
         justify-content: space-between;
         align-items: center;
-        gap: 20px;
+        gap: 1.25rem;
 
         .Socials-img {
-            min-width: 24px;
-            max-width: 24px;
+            min-width: 1.5rem;
+            max-width: 1.5rem;
             object-fit: contain;
         }
 
     }
 
+    /* Responsive para pequeños dispositivos */
     @media(max-width:628px) {
         width: 90%;
     }

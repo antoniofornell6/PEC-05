@@ -1,3 +1,4 @@
+(function () {
 //modo estricto
 'use strict'
 
@@ -26,3 +27,5 @@ headerA.forEach((valor) => {
         valor.classList.remove('isActive')
     })
 })
+
+})()

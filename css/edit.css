@@ -1,3 +1,4 @@
+/* Reset general */
 :root {
     font-size: 100%;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -162,15 +163,11 @@ body {
 
 
 
-
-/* Es posible que añada más adelante un position fixed o algo por el estilo para que,
-una vez se scrollea hacia abajo, el header se acorte y desaparezca, pero cuando hagas scroll hacia arriba, vuelva a aparercer en pequeño para desplegarse.
-Solo se vería desplegado si estás en el inicio inicio de esta web*/
-
+/* Menú encabezado principal de la web */
 .Header {
     width: 100%;
     background-color: var(--Global-Color-White);
-    border-bottom: solid 2px var(--Global-Color-Border);
+    border-bottom: solid .125rem var(--Global-Color-Border);
 
     display: flex;
     flex-flow: row nowrap;
@@ -181,13 +178,15 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     position: relative;
     z-index: 2;
 
+    /* Identidad / nombre del portfolio */
     .Header-h1 {
         text-transform: uppercase;
         font-size: 100%;
         font-weight: 400;
-        letter-spacing: 2px;
+        letter-spacing: .125rem;
     }
 
+    /* Menú con enlaces de navegación */
     .Header-nav {
         .Header-ul {
             display: flex;
@@ -207,6 +206,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+/* Botón del menú móvil */
 .Header-button {
     display: none;
 }
@@ -234,7 +234,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 }
 
 
-
+/* Responsive que oculta el menú horizontal y muestra el botón móvil */
 @media (max-width: 850px) {
     .Header-nav {
         display: none;
@@ -245,9 +245,10 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+/* Menú desplegable */
 .MenuOverlay {
     width: 100%;
-    height: 300px;
+    height: 18.75rem;
     background-color: var(--Global-Color-Section);
 
     position: fixed;
@@ -260,14 +261,12 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     transition: all .5s ease;
 
     .Header-nav--overlay {
-
-
         .Header-ul {
             display: flex;
             flex-flow: column nowrap;
             justify-content: space-between;
             align-items: center;
-            margin: 100px auto;
+            margin: 6.25rem auto;
             gap: 1.875rem;
 
 
@@ -291,6 +290,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
+/* Encabezado del main */
 .Introduction {
     width: 60%;
     display: flex;
@@ -298,8 +298,9 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     justify-content: start;
     align-items: start;
     margin: 3rem;
-    gap: 10px;
+    gap: .625rem;
 
+    /* Titulo principal */
     .Introduction-h2 {
         text-transform: uppercase;
         font-size: 1.5vh;
@@ -314,12 +315,14 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         hyphens: none
     }
 
+    /* Párrafo introductorio */
     .Intro-p {
         font-size: clamp(1rem, 2vw, 5rem);
         hyphens: none
     }
 }
 
+/* Proyectos sobre Cosentino */
 .Section-web {
     width: 90%;
     min-height: 90vh;
@@ -327,7 +330,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     flex-flow: column nowrap;
     justify-content: start;
     align-items: start;
-    gap: 10px;
+    gap: .625rem;
     margin: auto;
     padding: 3.125rem;
 
@@ -336,7 +339,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         font-weight: 600;
         margin: 1.25rem;
         padding: 1.25rem;
-        border: 2px solid var(--Global-Color-Section);
+        border: .125rem solid var(--Global-Color-Section);
         border-radius: 3.125rem;
     }
 
@@ -344,17 +347,19 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         text-transform: uppercase;
         font-size: clamp(1rem, 1.5vw, 5rem);
         font-weight: 100;
-        letter-spacing: 2px;
+        letter-spacing: .125rem;
     }
 
+    /* Nombre del proyecto */
     .Intro-h4 {
         font-size: clamp(2rem, 4vw, 8rem);
         font-weight: 100;
-        letter-spacing: 2px;
+        letter-spacing: .125rem;
         hyphens: none;
 
     }
 
+    /* Galería de imágenes */
     .Section-pictures {
         width: 100%;
         display: grid;
@@ -495,7 +500,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
             hyphens: none
         }
 
-
+        /* Ficha técnica: Rol y Año */
         .Prop {
             display: flex;
             flex-flow: column nowrap;
@@ -511,7 +516,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: center;
                 gap: 1.25rem;
                 padding: .625rem;
-                border: 2px solid var(--Global-Color-Section);
+                border: .125rem solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Rol-h5 {
@@ -537,9 +542,9 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 flex-flow: row nowrap;
                 justify-content: space-between;
                 align-items: center;
-                gap: 20px;
+                gap: 1.25rem;
                 padding: .625rem;
-                border: 2px solid var(--Global-Color-Section);
+                border: .125rem solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Year-h5 {
@@ -571,7 +576,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 }
 
-
+/* Proyectos sobre AVILA:DOS */
 .Section-web--avila {
 
     width: 90%;
@@ -581,7 +586,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     flex-flow: column nowrap;
     justify-content: start;
     align-items: start;
-    gap: 10px;
+    gap: .625rem;
     margin: auto;
     padding: 3.125rem;
 
@@ -590,16 +595,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         text-transform: uppercase;
         font-size: clamp(1rem, 1.5vw, 5rem);
         font-weight: 100;
-        letter-spacing: 2px;
+        letter-spacing: .125rem;
     }
 
+    /* Nombre del proyecto */
     .Intro-h4 {
         font-size: clamp(2rem, 4vw, 8rem);
         font-weight: 100;
-        letter-spacing: 2px;
+        letter-spacing: .125rem;
         hyphens: none;
     }
 
+    /* Galería de imágenes */
     .Section-pictures {
         width: 100%;
         display: grid;
@@ -607,6 +614,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         gap: 1.25rem;
         margin: 1.25rem auto;
 
+        /* Imagen destacada */
         .Picture-work--avila {
             width: 100%;
             min-height: 60vh;
@@ -756,7 +764,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 align-items: center;
                 gap: 1.25rem;
                 padding: .625rem;
-                border: 2px solid var(--Global-Color-Section);
+                border: .125rem solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Rol-h5 {
@@ -782,9 +790,9 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 flex-flow: row nowrap;
                 justify-content: space-between;
                 align-items: center;
-                gap: 20px;
+                gap: 1.25rem;
                 padding: .625rem;
-                border: 2px solid var(--Global-Color-Section);
+                border: .125rem solid var(--Global-Color-Section);
                 border-radius: .25rem;
 
                 .Year-h5 {
@@ -815,7 +823,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
-
+/* Lightbox para una vista ampliada de las imágenes */
 .Lightbox {
     width: 100%;
     height: 100%;
@@ -854,7 +862,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 }
 
 
-
+/* Pie de la web */
 .Footer {
     width: 70%;
     display: flex;
@@ -865,11 +873,13 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     margin: auto;
     padding: 1.25rem;
 
+    /* Nombre del perfil */
     .Footer-h3 {
         font-size: clamp(0.8rem, 0.5vw, 5rem);
         hyphens: none;
     }
 
+    /* Lista de iconos de redes sociales */
     .Footer-ul {
         display: flex;
         flex-flow: row nowrap;
@@ -885,6 +895,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
     }
 
+    /* Responsive para pequeños dispositivos */
     @media(max-width:1000px) {
         width: 90%;
     }

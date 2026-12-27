@@ -1,3 +1,4 @@
+/* Reset general */
 :root {
     font-size: 100%;
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -164,10 +165,8 @@ body {
 
 
 
-/* Es posible que añada más adelante un position fixed o algo por el estilo para que,
-una vez se scrollea hacia abajo, el header se acorte y desaparezca, pero cuando hagas scroll hacia arriba, vuelva a aparercer en pequeño para desplegarse.
-Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
+/* Menú encabezado principal de la web */
 .Header {
     width: 100%;
     background-color: var(--Global-Color-White);
@@ -182,6 +181,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     position: relative;
     z-index: 2;
 
+    /* Identidad / nombre del portfolio */
     .Header-h1 {
         text-transform: uppercase;
         font-size: 100%;
@@ -189,6 +189,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         letter-spacing: 2px;
     }
 
+    /* Menú con enlaces de navegación */
     .Header-nav {
         .Header-ul {
             display: flex;
@@ -208,6 +209,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+/* Botón del menú móvil */
 .Header-button {
     display: none;
 }
@@ -235,7 +237,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 }
 
 
-
+/* Responsive que oculta el menú horizontal y muestra el botón móvil */
 @media (max-width: 53.125rem) {
     .Header-nav {
         display: none;
@@ -246,9 +248,10 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+/* Menú desplegable */
 .MenuOverlay {
     width: 100%;
-    height: 300px;
+    height: 18.75rem;
     background-color: var(--Global-Color-Section);
 
     position: fixed;
@@ -268,7 +271,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
             flex-flow: column nowrap;
             justify-content: space-between;
             align-items: center;
-            margin: 100px auto;
+            margin: 6.25rem auto;
             gap: 1.875rem;
 
 
@@ -290,7 +293,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-
+/* Encabezado del main */
 .Introduction {
     width: 100%;
     min-height: 30vh;
@@ -306,6 +309,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         padding: 3rem;
     }
 
+    /* Titulo principal */
     .Introduction-h2 {
         max-width: 100%;
         font-size: clamp(2rem, 5vw, 5rem);
@@ -318,6 +322,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         align-items: start;
     }
 
+    /* Párrafo introductorio */
     .Text {
         width: 100%;
         display: flex;
@@ -337,7 +342,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
 
-
+/* Proyectos destacados de mi portfolio */
 .Section-work {
 
     width: 100%;
@@ -364,7 +369,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         width: 90%;
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
+        gap: .625rem;
 
         .Section-li--work {
             background-color: var(--Global-Color-Section);
@@ -385,7 +390,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                 .Work-h4--title {
                     color: var(--Global-Color-White);
                     font-size: 5vh;
-                    text-shadow: 0 5px 5px var(--Global-Color-Section);
+                    text-shadow: 0 .3125rem .3125rem var(--Global-Color-Section);
                 }
 
 
@@ -410,10 +415,10 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                     }
 
                     .Work-a {
-                        border: solid 2px var(--Global-Color-White);
+                        border: solid .125rem var(--Global-Color-White);
                         color: var(--Global-Color-White);
-                        padding: 10px;
-                        border-radius: 5px;
+                        padding: .625rem;
+                        border-radius: .3125rem;
                         font-size: .9375rem;
                         font-weight: 600;
 
@@ -425,7 +430,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         }
     }
 
-
+    /* Imágenes de portada por categoría de proyecto */
     .work-web {
         background-image: url(../assets/web-renault-car.png);
 
@@ -434,7 +439,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
     .work-ux {
         background-image: url(../assets/web-pixar-toy.png);
-        backdrop-filter: blur(20);
+        backdrop-filter: blur(1.25rem);
     }
 
     .work-social {
@@ -448,7 +453,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 
     .Section-li--work {
-        perspective: 1200px;
+        perspective: 75rem;
     }
 
 
@@ -482,15 +487,18 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     }
 }
 
+
+
+/* Servicios y capacidades */
 .Section-service {
     width: 100%;
     display: flex;
     flex-flow: column nowrap;
     justify-content: center;
     align-items: center;
-    gap: 20px;
-    margin: 20px auto;
-    padding: 20px;
+    gap: 1.25rem;
+    margin: 1.25rem auto;
+    padding: 1.25rem;
 
     .Section-h3 {
         width: 90%;
@@ -498,11 +506,12 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
         font-weight: 600;
     }
 
+    /* Grid de 3 para enseñar los servicios */
     .Service {
         width: 90%;
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
+        gap: .625rem;
 
         .Service-design {
             background-color: var(--Global-Color-White);
@@ -559,6 +568,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
                     gap: .9375rem;
                 }
 
+                /* Responsive para volver a 1 columna */
                 @media (max-width: 800px) {
                     grid-template-columns: 1fr;
                     gap: .125rem;
@@ -577,6 +587,8 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
 }
 
+
+/* Pie de la web */
 .Footer {
     width: 70%;
     display: flex;
@@ -587,11 +599,13 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
     margin: auto;
     padding: 1.25rem;
 
+    /* Nombre del perfil */
     .Footer-h3 {
         font-size: clamp(0.8rem, 0.5vw, 5rem);
         hyphens: none;
     }
 
+    /* Lista de iconos de redes sociales */
     .Footer-ul {
         display: flex;
         flex-flow: row nowrap;
@@ -607,6 +621,7 @@ Solo se vería desplegado si estás en el inicio inicio de esta web*/
 
     }
 
+    /* Responsive para pequeños dispositivos */
     @media(max-width:1000px) {
         width: 90%;
     }

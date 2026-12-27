@@ -1,16 +1,18 @@
+//modo estricto
 'use strict'
 
-
+//Menu desplegable en el menú cuando haya que hacer responsive en versiones reducidas
 const headerButton = document.querySelector(`.Header-button`)
 const menuOverlay = document.querySelector(`.MenuOverlay`)
-console.log(headerButton)
-console.log(menuOverlay)
+
 
 headerButton.addEventListener(`click`, (e) => {
     menuOverlay.classList.toggle(`isVisible`)
     headerButton.classList.toggle(`isOpen`)
 })
 
+
+// Efecto de grosor en los enlaces del menú
 const headerA = document.querySelectorAll('.Header-a')
 
 headerA.forEach((valor) => {
@@ -28,7 +30,7 @@ headerA.forEach((valor) => {
 
 
 
-
+// Lightbox para hacer galería de imágenes ampliada. Código ayudado por el comentario de Edu en la PEC 05
 const sectionImgs = document.querySelectorAll('.Section-img')
 const lightboxes = document.querySelectorAll('.Lightbox')
 const lightboxButtons = document.querySelectorAll('.Lightbox-button')
